@@ -18,7 +18,7 @@ permissions:
 jobs:
   test:
     name: "PHP ${{ matrix.php }}"
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2604
 
     strategy:
       fail-fast: false
@@ -54,7 +54,7 @@ jobs:
 
   lowest:
     name: "Lowest supported dependencies"
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2604
 
     steps:
       - uses: actions/checkout@v4
